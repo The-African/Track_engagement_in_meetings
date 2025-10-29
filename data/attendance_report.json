@@ -1,0 +1,2519 @@
+{
+  "summary": {
+    "total_sessions": 6,
+    "total_unique_students": 49,
+    "date_range": {
+      "start": "2025/09/09",
+      "end": "2025/09/25"
+    },
+    "avg_attendance_per_session": 44.3
+  },
+  "sessions": {
+    "2025/09/09": {
+      "date": "2025/09/09",
+      "time": "11:23",
+      "transcript_file": "Ethics in Software Engineering - C2 - 2025_09_09 11_23 CAT - Transcript.txt",
+      "chat_file": "Ethics in Software Engineering - C2 - 2025_09_09 11_23 CAT - Chat",
+      "attendees": [
+        "Adediwura Adedigba",
+        "Ajok Atem Biar",
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Benaiah Raini",
+        "Bryan Bakongo Bwemou",
+        "Chidera Anele",
+        "Chidiebere Ekwedike",
+        "Cynthia Nekesa",
+        "Denys Ntwaritaganzwa",
+        "Divine Ishimwe",
+        "Eliane Munezero",
+        "Emmanuel Obolo",
+        "Emmanuel Oden",
+        "Esther Umunyana",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Fidel Impano",
+        "Geofrey Tumwesigye",
+        "In?s Ikirezi",
+        "Innocente Gihozo",
+        "Ismail Kewa",
+        "Jesse Kiguta",
+        "Jordan Nguepi",
+        "Josephine Mutesi",
+        "Jules Gatete",
+        "Justice Chukwuonye",
+        "Kevin Mugisha",
+        "Lindah Nyambura",
+        "Mahamat Ahmat",
+        "Marion Mwangi",
+        "Merveille Kangabire",
+        "Micah Buldo",
+        "Oluwatidemilade Olorunsola",
+        "Onochie Igboerika",
+        "Purity Kihiu",
+        "Rohaenat Mustapha",
+        "Rosine Uwineza",
+        "Shobi Ola-Adisa",
+        "Sifa Mwachoni",
+        "Simeon Nsabiyumva",
+        "Tesfahun Zana Fola",
+        "Theodora Omunizua",
+        "Vanessa Umugwaneza"
+      ],
+      "total_attendees": 43,
+      "speaking_interactions": {
+        "Adediwura Adedigba": 1,
+        "Emmanuel Oden": 6,
+        "Chidiebere Ekwedike": 2,
+        "Jesse Kiguta": 6,
+        "Benaiah Raini": 3,
+        "Eyiniolaoluwasimi Fagbemi": 2,
+        "Ange Mukundente": 2,
+        "Geofrey Tumwesigye": 2
+      },
+      "chat_interactions": {
+        "Merveille Kangabire": 2,
+        "Jesse Kiguta": 10,
+        "Eyiniolaoluwasimi Fagbemi": 17,
+        "Ismail Kewa": 8,
+        "Chidiebere Ekwedike": 13,
+        "Onochie Igboerika": 9,
+        "Adediwura Adedigba": 11,
+        "Purity Kihiu": 2,
+        "Chidera Anele": 4,
+        "Oluwatidemilade Olorunsola": 1,
+        "Lindah Nyambura": 2,
+        "Emmanuel Oden": 20,
+        "Shobi Ola-Adisa": 5,
+        "In?s Ikirezi": 5,
+        "Geofrey Tumwesigye": 4,
+        "Rohaenat Mustapha": 1,
+        "Jules Gatete": 2,
+        "Sifa Mwachoni": 6,
+        "Emmanuel Obolo": 13,
+        "Divine Ishimwe": 2,
+        "Ange Mukundente": 4,
+        "Rosine Uwineza": 3,
+        "Bryan Bakongo Bwemou": 1,
+        "Albertine Ingabire": 3,
+        "Justice Chukwuonye": 3,
+        "Tesfahun Zana Fola": 4,
+        "Ajok Atem Biar": 1,
+        "Fidel Impano": 2,
+        "Theodora Omunizua": 3,
+        "Benaiah Raini": 1,
+        "Denys Ntwaritaganzwa": 2,
+        "Josephine Mutesi": 5,
+        "Micah Buldo": 2,
+        "Mahamat Ahmat": 4
+      },
+      "time_participation": {
+        "00:10": 2,
+        "00:30": 2,
+        "00:50": 2,
+        "01:10": 1,
+        "01:20": 2
+      },
+      "students_who_spoke": [
+        "Adediwura Adedigba",
+        "Emmanuel Oden",
+        "Chidiebere Ekwedike",
+        "Jesse Kiguta",
+        "Benaiah Raini",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Ange Mukundente",
+        "Geofrey Tumwesigye"
+      ],
+      "students_who_chatted": [
+        "Merveille Kangabire",
+        "Jesse Kiguta",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Ismail Kewa",
+        "Chidiebere Ekwedike",
+        "Onochie Igboerika",
+        "Adediwura Adedigba",
+        "Purity Kihiu",
+        "Chidera Anele",
+        "Oluwatidemilade Olorunsola",
+        "Lindah Nyambura",
+        "Emmanuel Oden",
+        "Shobi Ola-Adisa",
+        "In?s Ikirezi",
+        "Geofrey Tumwesigye",
+        "Rohaenat Mustapha",
+        "Jules Gatete",
+        "Sifa Mwachoni",
+        "Emmanuel Obolo",
+        "Divine Ishimwe",
+        "Ange Mukundente",
+        "Rosine Uwineza",
+        "Bryan Bakongo Bwemou",
+        "Albertine Ingabire",
+        "Justice Chukwuonye",
+        "Tesfahun Zana Fola",
+        "Ajok Atem Biar",
+        "Fidel Impano",
+        "Theodora Omunizua",
+        "Benaiah Raini",
+        "Denys Ntwaritaganzwa",
+        "Josephine Mutesi",
+        "Micah Buldo",
+        "Mahamat Ahmat"
+      ],
+      "total_speakers": 8,
+      "total_chatters": 34,
+      "silent_students": [
+        "Cynthia Nekesa",
+        "Eliane Munezero",
+        "Esther Umunyana",
+        "Innocente Gihozo",
+        "Jordan Nguepi",
+        "Kevin Mugisha",
+        "Marion Mwangi",
+        "Vanessa Umugwaneza"
+      ]
+    },
+    "2025/09/11": {
+      "date": "2025/09/11",
+      "time": "11:10",
+      "transcript_file": "Ethics in Software Engineering - C2 - 2025_09_11 11_10 CAT - Transcript.txt",
+      "chat_file": "Ethics in Software Engineering - C2 - 2025_09_11 11_10 CAT - Chat",
+      "attendees": [
+        "Adediwura Adedigba",
+        "Ajok Atem Biar",
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Benaiah Raini",
+        "Bernice Uwituze",
+        "Bryan Bakongo Bwemou",
+        "Chidera Anele",
+        "Chidiebere Ekwedike",
+        "Cynthia Nekesa",
+        "Denys Ntwaritaganzwa",
+        "Divine Ishimwe",
+        "Eliane Munezero",
+        "Emmanuel Obolo",
+        "Emmanuel Oden",
+        "Esther Umunyana",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Festus Bigirimana",
+        "Fidel Impano",
+        "Geofrey Tumwesigye",
+        "In?s Ikirezi",
+        "Innocente Gihozo",
+        "Ismail Kewa",
+        "Jesse Kiguta",
+        "Jordan Nguepi",
+        "Josephine Mutesi",
+        "Josiane Ishimwe",
+        "Jules Gatete",
+        "Justice Chukwuonye",
+        "Lindah Nyambura",
+        "Magot Guut",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Merveille Kangabire",
+        "Micah Buldo",
+        "Oluwatidemilade Olorunsola",
+        "Onochie Igboerika",
+        "Purity Kihiu",
+        "Rohaenat Mustapha",
+        "Rosine Uwineza",
+        "Shobi Ola-Adisa",
+        "Sifa Mwachoni",
+        "Simeon Nsabiyumva",
+        "Tesfahun Zana Fola",
+        "Theodora Omunizua",
+        "Vanessa Umugwaneza"
+      ],
+      "total_attendees": 46,
+      "speaking_interactions": {
+        "Onochie Igboerika": 12,
+        "Emmanuel Oden": 1,
+        "Lindah Nyambura": 2,
+        "Eyiniolaoluwasimi Fagbemi": 20,
+        "Emmanuel Obolo": 1,
+        "Adediwura Adedigba": 3
+      },
+      "chat_interactions": {
+        "Eyiniolaoluwasimi Fagbemi": 8,
+        "Justice Chukwuonye": 3,
+        "Theodora Omunizua": 3,
+        "Geofrey Tumwesigye": 2,
+        "Emmanuel Oden": 10,
+        "Divine Ishimwe": 2,
+        "Merveille Kangabire": 1,
+        "Jules Gatete": 1,
+        "Lindah Nyambura": 4,
+        "Eliane Munezero": 1,
+        "Rohaenat Mustapha": 1,
+        "Festus Bigirimana": 2,
+        "Onochie Igboerika": 2,
+        "Magot Guut": 2,
+        "Ismail Kewa": 7,
+        "In?s Ikirezi": 2,
+        "Tesfahun Zana Fola": 2,
+        "Ange Mukundente": 3,
+        "Bryan Bakongo Bwemou": 1,
+        "Jesse Kiguta": 4,
+        "Emmanuel Obolo": 5,
+        "Chidera Anele": 5,
+        "Adediwura Adedigba": 7,
+        "Albertine Ingabire": 1,
+        "Josiane Ishimwe": 1,
+        "Rosine Uwineza": 1,
+        "Shobi Ola-Adisa": 1,
+        "Ajok Atem Biar": 1
+      },
+      "time_participation": {
+        "00:30": 2,
+        "00:40": 1,
+        "00:50": 2,
+        "01:00": 2
+      },
+      "students_who_spoke": [
+        "Onochie Igboerika",
+        "Emmanuel Oden",
+        "Lindah Nyambura",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Emmanuel Obolo",
+        "Adediwura Adedigba"
+      ],
+      "students_who_chatted": [
+        "Eyiniolaoluwasimi Fagbemi",
+        "Justice Chukwuonye",
+        "Theodora Omunizua",
+        "Geofrey Tumwesigye",
+        "Emmanuel Oden",
+        "Divine Ishimwe",
+        "Merveille Kangabire",
+        "Jules Gatete",
+        "Lindah Nyambura",
+        "Eliane Munezero",
+        "Rohaenat Mustapha",
+        "Festus Bigirimana",
+        "Onochie Igboerika",
+        "Magot Guut",
+        "Ismail Kewa",
+        "In?s Ikirezi",
+        "Tesfahun Zana Fola",
+        "Ange Mukundente",
+        "Bryan Bakongo Bwemou",
+        "Jesse Kiguta",
+        "Emmanuel Obolo",
+        "Chidera Anele",
+        "Adediwura Adedigba",
+        "Albertine Ingabire",
+        "Josiane Ishimwe",
+        "Rosine Uwineza",
+        "Shobi Ola-Adisa",
+        "Ajok Atem Biar"
+      ],
+      "total_speakers": 6,
+      "total_chatters": 28,
+      "silent_students": [
+        "Benaiah Raini",
+        "Bernice Uwituze",
+        "Chidiebere Ekwedike",
+        "Cynthia Nekesa",
+        "Denys Ntwaritaganzwa",
+        "Esther Umunyana",
+        "Fidel Impano",
+        "Innocente Gihozo",
+        "Jordan Nguepi",
+        "Josephine Mutesi",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Micah Buldo",
+        "Oluwatidemilade Olorunsola",
+        "Purity Kihiu",
+        "Sifa Mwachoni",
+        "Vanessa Umugwaneza"
+      ]
+    },
+    "2025/09/16": {
+      "date": "2025/09/16",
+      "time": "11:11",
+      "transcript_file": "Ethics in Software Engineering - C2 - 2025_09_16 11_11 CAT - Transcript.txt",
+      "chat_file": "Ethics in Software Engineering - C2 - 2025_09_16 11_11 CAT - Chat",
+      "attendees": [
+        "Adediwura Adedigba",
+        "Ajok Atem Biar",
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Benaiah Raini",
+        "Bernice Uwituze",
+        "Bryan Bakongo Bwemou",
+        "Chidera Anele",
+        "Chidiebere Ekwedike",
+        "Cynthia Nekesa",
+        "Divine Ishimwe",
+        "Eliane Munezero",
+        "Emmanuel Obolo",
+        "Emmanuel Oden",
+        "Esther Umunyana",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Festus Bigirimana",
+        "Fidel Impano",
+        "Geofrey Tumwesigye",
+        "In?s Ikirezi",
+        "Innocente Gihozo",
+        "Ismail Kewa",
+        "Jesse Kiguta",
+        "Jordan Nguepi",
+        "Josephine Mutesi",
+        "Jules Gatete",
+        "Kingdavid Chukwumere",
+        "Lindah Nyambura",
+        "Mahamat Ahmat",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Merveille Kangabire",
+        "Micah Buldo",
+        "Oluwatidemilade Olorunsola",
+        "Onochie Igboerika",
+        "Purity Kihiu",
+        "Rohaenat Mustapha",
+        "Rosine Uwineza",
+        "Shobi Ola-Adisa",
+        "Sifa Mwachoni",
+        "Simeon Nsabiyumva",
+        "Tesfahun Zana Fola",
+        "Theodora Omunizua",
+        "Vanessa Umugwaneza"
+      ],
+      "total_attendees": 44,
+      "speaking_interactions": {
+        "In?s Ikirezi": 1,
+        "Benaiah Raini": 4,
+        "Merveille Kangabire": 3,
+        "Adediwura Adedigba": 6,
+        "Emmanuel Oden": 3
+      },
+      "chat_interactions": {
+        "Micah Buldo": 2,
+        "Chidiebere Ekwedike": 1,
+        "Eyiniolaoluwasimi Fagbemi": 2,
+        "Josephine Mutesi": 1,
+        "Jesse Kiguta": 4,
+        "Chidera Anele": 3,
+        "Lindah Nyambura": 1,
+        "Ajok Atem Biar": 2,
+        "Adediwura Adedigba": 3,
+        "Rohaenat Mustapha": 2,
+        "Emmanuel Oden": 3,
+        "Purity Kihiu": 1,
+        "Rosine Uwineza": 1,
+        "Theodora Omunizua": 1
+      },
+      "time_participation": {
+        "00:10": 1,
+        "00:20": 1,
+        "00:30": 2,
+        "01:00": 1,
+        "01:10": 2
+      },
+      "students_who_spoke": [
+        "In?s Ikirezi",
+        "Benaiah Raini",
+        "Merveille Kangabire",
+        "Adediwura Adedigba",
+        "Emmanuel Oden"
+      ],
+      "students_who_chatted": [
+        "Micah Buldo",
+        "Chidiebere Ekwedike",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Josephine Mutesi",
+        "Jesse Kiguta",
+        "Chidera Anele",
+        "Lindah Nyambura",
+        "Ajok Atem Biar",
+        "Adediwura Adedigba",
+        "Rohaenat Mustapha",
+        "Emmanuel Oden",
+        "Purity Kihiu",
+        "Rosine Uwineza",
+        "Theodora Omunizua"
+      ],
+      "total_speakers": 5,
+      "total_chatters": 14,
+      "silent_students": [
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Bernice Uwituze",
+        "Bryan Bakongo Bwemou",
+        "Cynthia Nekesa",
+        "Divine Ishimwe",
+        "Eliane Munezero",
+        "Emmanuel Obolo",
+        "Esther Umunyana",
+        "Festus Bigirimana",
+        "Fidel Impano",
+        "Geofrey Tumwesigye",
+        "Innocente Gihozo",
+        "Ismail Kewa",
+        "Jordan Nguepi",
+        "Jules Gatete",
+        "Kingdavid Chukwumere",
+        "Mahamat Ahmat",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Oluwatidemilade Olorunsola",
+        "Onochie Igboerika",
+        "Shobi Ola-Adisa",
+        "Sifa Mwachoni",
+        "Tesfahun Zana Fola",
+        "Vanessa Umugwaneza"
+      ]
+    },
+    "2025/09/18": {
+      "date": "2025/09/18",
+      "time": "11:15",
+      "transcript_file": "Ethics in Software Engineering - C2 - 2025_09_18 11_15 CAT - Transcript.txt",
+      "chat_file": "Ethics in Software Engineering - C2 - 2025_09_18 11_15 CAT - Chat",
+      "attendees": [
+        "Adediwura Adedigba",
+        "Ajok Atem Biar",
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Benaiah Raini",
+        "Bernice Uwituze",
+        "Bryan Bakongo Bwemou",
+        "Chidera Anele",
+        "Chidiebere Ekwedike",
+        "Cynthia Nekesa",
+        "Divine Ishimwe",
+        "Eliane Munezero",
+        "Emmanuel Obolo",
+        "Emmanuel Oden",
+        "Esther Umunyana",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Festus Bigirimana",
+        "Geofrey Tumwesigye",
+        "In?s Ikirezi",
+        "Innocente Gihozo",
+        "Ismail Kewa",
+        "Jesse Kiguta",
+        "Josephine Mutesi",
+        "Jules Gatete",
+        "Justice Chukwuonye",
+        "Kingdavid Chukwumere",
+        "Lindah Nyambura",
+        "Magot Guut",
+        "Mahamat Ahmat",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Merveille Kangabire",
+        "Micah Buldo",
+        "Oluwatidemilade Olorunsola",
+        "Onochie Igboerika",
+        "Purity Kihiu",
+        "Rosine Uwineza",
+        "Shobi Ola-Adisa",
+        "Sifa Mwachoni",
+        "Simeon Nsabiyumva",
+        "Tesfahun Zana Fola",
+        "Theodora Omunizua",
+        "Vanessa Umugwaneza"
+      ],
+      "total_attendees": 43,
+      "speaking_interactions": {
+        "Shobi Ola-Adisa": 2,
+        "Eyiniolaoluwasimi Fagbemi": 8,
+        "Chidera Anele": 9,
+        "Onochie Igboerika": 7,
+        "Chidiebere Ekwedike": 4,
+        "Adediwura Adedigba": 5,
+        "Josephine Mutesi": 5,
+        "Lindah Nyambura": 8,
+        "Rosine Uwineza": 3,
+        "Magot Guut": 2,
+        "Emmanuel Oden": 6,
+        "Benaiah Raini": 2,
+        "Sifa Mwachoni": 2,
+        "Micah Buldo": 2,
+        "Purity Kihiu": 4
+      },
+      "chat_interactions": {
+        "Eyiniolaoluwasimi Fagbemi": 22,
+        "Chidera Anele": 32,
+        "Lindah Nyambura": 6,
+        "Chidiebere Ekwedike": 25,
+        "Bryan Bakongo Bwemou": 4,
+        "Micah Buldo": 9,
+        "Josephine Mutesi": 4,
+        "Tesfahun Zana Fola": 7,
+        "Adediwura Adedigba": 19,
+        "Jules Gatete": 4,
+        "Mahamat Ahmat": 4,
+        "Oluwatidemilade Olorunsola": 1,
+        "Ajok Atem Biar": 3,
+        "Onochie Igboerika": 8,
+        "Ismail Kewa": 2,
+        "Esther Umunyana": 2,
+        "Theodora Omunizua": 10,
+        "Magot Guut": 2,
+        "Shobi Ola-Adisa": 2,
+        "Justice Chukwuonye": 6,
+        "Benaiah Raini": 4,
+        "Eliane Munezero": 1,
+        "Geofrey Tumwesigye": 1,
+        "Cynthia Nekesa": 1,
+        "Innocente Gihozo": 1,
+        "Albertine Ingabire": 4,
+        "Merveille Kangabire": 7,
+        "Vanessa Umugwaneza": 3,
+        "Rosine Uwineza": 1,
+        "Marion Mwangi": 1,
+        "Emmanuel Oden": 14,
+        "Ange Mukundente": 1,
+        "In?s Ikirezi": 2,
+        "Divine Ishimwe": 2,
+        "Purity Kihiu": 3,
+        "Jesse Kiguta": 3,
+        "Sifa Mwachoni": 1,
+        "Bernice Uwituze": 1
+      },
+      "time_participation": {
+        "00:20": 5,
+        "00:30": 8,
+        "00:40": 8,
+        "00:50": 1,
+        "01:00": 1,
+        "01:10": 5,
+        "01:20": 1
+      },
+      "students_who_spoke": [
+        "Shobi Ola-Adisa",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Chidera Anele",
+        "Onochie Igboerika",
+        "Chidiebere Ekwedike",
+        "Adediwura Adedigba",
+        "Josephine Mutesi",
+        "Lindah Nyambura",
+        "Rosine Uwineza",
+        "Magot Guut",
+        "Emmanuel Oden",
+        "Benaiah Raini",
+        "Sifa Mwachoni",
+        "Micah Buldo",
+        "Purity Kihiu"
+      ],
+      "students_who_chatted": [
+        "Eyiniolaoluwasimi Fagbemi",
+        "Chidera Anele",
+        "Lindah Nyambura",
+        "Chidiebere Ekwedike",
+        "Bryan Bakongo Bwemou",
+        "Micah Buldo",
+        "Josephine Mutesi",
+        "Tesfahun Zana Fola",
+        "Adediwura Adedigba",
+        "Jules Gatete",
+        "Mahamat Ahmat",
+        "Oluwatidemilade Olorunsola",
+        "Ajok Atem Biar",
+        "Onochie Igboerika",
+        "Ismail Kewa",
+        "Esther Umunyana",
+        "Theodora Omunizua",
+        "Magot Guut",
+        "Shobi Ola-Adisa",
+        "Justice Chukwuonye",
+        "Benaiah Raini",
+        "Eliane Munezero",
+        "Geofrey Tumwesigye",
+        "Cynthia Nekesa",
+        "Innocente Gihozo",
+        "Albertine Ingabire",
+        "Merveille Kangabire",
+        "Vanessa Umugwaneza",
+        "Rosine Uwineza",
+        "Marion Mwangi",
+        "Emmanuel Oden",
+        "Ange Mukundente",
+        "In?s Ikirezi",
+        "Divine Ishimwe",
+        "Purity Kihiu",
+        "Jesse Kiguta",
+        "Sifa Mwachoni",
+        "Bernice Uwituze"
+      ],
+      "total_speakers": 15,
+      "total_chatters": 38,
+      "silent_students": [
+        "Emmanuel Obolo",
+        "Festus Bigirimana",
+        "Kingdavid Chukwumere",
+        "Mary Doh"
+      ]
+    },
+    "2025/09/23": {
+      "date": "2025/09/23",
+      "time": "11:03",
+      "transcript_file": "Ethics in Software Engineering - C2 - 2025_09_23 11_03 CAT - Transcript.txt",
+      "chat_file": "Ethics in Software Engineering - C2 - 2025_09_23 11_03 CAT - Chat",
+      "attendees": [
+        "Adediwura Adedigba",
+        "Ajok Atem Biar",
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Benaiah Raini",
+        "Bernice Uwituze",
+        "Bryan Bakongo Bwemou",
+        "Chidera Anele",
+        "Chidiebere Ekwedike",
+        "Cynthia Nekesa",
+        "Denys Ntwaritaganzwa",
+        "Divine Ishimwe",
+        "Eliane Munezero",
+        "Emmanuel Obolo",
+        "Emmanuel Oden",
+        "Esther Umunyana",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Geofrey Tumwesigye",
+        "In?s Ikirezi",
+        "Innocente Gihozo",
+        "Ismail Kewa",
+        "Jesse Kiguta",
+        "Jordan Nguepi",
+        "Jules Gatete",
+        "Justice Chukwuonye",
+        "Kevin Mugisha",
+        "Kingdavid Chukwumere",
+        "Lindah Nyambura",
+        "Mahamat Ahmat",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Merveille Kangabire",
+        "Micah Buldo",
+        "Oluwatidemilade Olorunsola",
+        "Onochie Igboerika",
+        "Purity Kihiu",
+        "Rohaenat Mustapha",
+        "Rosine Uwineza",
+        "Shobi Ola-Adisa",
+        "Sifa Mwachoni",
+        "Simeon Nsabiyumva",
+        "Tesfahun Zana Fola",
+        "Theodora Omunizua",
+        "Vanessa Umugwaneza"
+      ],
+      "total_attendees": 44,
+      "speaking_interactions": {
+        "Jordan Nguepi": 1,
+        "Kingdavid Chukwumere": 1,
+        "Bernice Uwituze": 2,
+        "Cynthia Nekesa": 1,
+        "Innocente Gihozo": 1,
+        "Denys Ntwaritaganzwa": 1,
+        "Lindah Nyambura": 16,
+        "Shobi Ola-Adisa": 7,
+        "Chidiebere Ekwedike": 2,
+        "Onochie Igboerika": 6,
+        "Benaiah Raini": 8,
+        "Merveille Kangabire": 3,
+        "Albertine Ingabire": 1
+      },
+      "chat_interactions": {
+        "Chidera Anele": 6,
+        "Adediwura Adedigba": 14,
+        "Chidiebere Ekwedike": 12,
+        "In?s Ikirezi": 1,
+        "Denys Ntwaritaganzwa": 2,
+        "Eyiniolaoluwasimi Fagbemi": 3,
+        "Onochie Igboerika": 4,
+        "Lindah Nyambura": 4,
+        "Kingdavid Chukwumere": 2,
+        "Vanessa Umugwaneza": 2,
+        "Ismail Kewa": 2,
+        "Theodora Omunizua": 4,
+        "Jordan Nguepi": 3,
+        "Jesse Kiguta": 3,
+        "Micah Buldo": 2,
+        "Emmanuel Obolo": 7,
+        "Mahamat Ahmat": 3,
+        "Jules Gatete": 1,
+        "Bryan Bakongo Bwemou": 2,
+        "Ajok Atem Biar": 4,
+        "Shobi Ola-Adisa": 1,
+        "Innocente Gihozo": 1,
+        "Cynthia Nekesa": 1,
+        "Kevin Mugisha": 2,
+        "Divine Ishimwe": 1,
+        "Purity Kihiu": 2
+      },
+      "time_participation": {
+        "00:00": 5,
+        "00:10": 3,
+        "00:20": 3,
+        "00:40": 2,
+        "00:50": 2,
+        "01:20": 1
+      },
+      "students_who_spoke": [
+        "Jordan Nguepi",
+        "Kingdavid Chukwumere",
+        "Bernice Uwituze",
+        "Cynthia Nekesa",
+        "Innocente Gihozo",
+        "Denys Ntwaritaganzwa",
+        "Lindah Nyambura",
+        "Shobi Ola-Adisa",
+        "Chidiebere Ekwedike",
+        "Onochie Igboerika",
+        "Benaiah Raini",
+        "Merveille Kangabire",
+        "Albertine Ingabire"
+      ],
+      "students_who_chatted": [
+        "Chidera Anele",
+        "Adediwura Adedigba",
+        "Chidiebere Ekwedike",
+        "In?s Ikirezi",
+        "Denys Ntwaritaganzwa",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Onochie Igboerika",
+        "Lindah Nyambura",
+        "Kingdavid Chukwumere",
+        "Vanessa Umugwaneza",
+        "Ismail Kewa",
+        "Theodora Omunizua",
+        "Jordan Nguepi",
+        "Jesse Kiguta",
+        "Micah Buldo",
+        "Emmanuel Obolo",
+        "Mahamat Ahmat",
+        "Jules Gatete",
+        "Bryan Bakongo Bwemou",
+        "Ajok Atem Biar",
+        "Shobi Ola-Adisa",
+        "Innocente Gihozo",
+        "Cynthia Nekesa",
+        "Kevin Mugisha",
+        "Divine Ishimwe",
+        "Purity Kihiu"
+      ],
+      "total_speakers": 13,
+      "total_chatters": 26,
+      "silent_students": [
+        "Ange Mukundente",
+        "Eliane Munezero",
+        "Emmanuel Oden",
+        "Esther Umunyana",
+        "Geofrey Tumwesigye",
+        "Justice Chukwuonye",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Oluwatidemilade Olorunsola",
+        "Rohaenat Mustapha",
+        "Rosine Uwineza",
+        "Sifa Mwachoni",
+        "Tesfahun Zana Fola"
+      ]
+    },
+    "2025/09/25": {
+      "date": "2025/09/25",
+      "time": "11:17",
+      "transcript_file": "Ethics in Software Engineering - C2 - 2025_09_25 11_17 CAT - Transcript.txt",
+      "chat_file": "Ethics in Software Engineering - C2 - 2025_09_25 11_17 CAT - Chat",
+      "attendees": [
+        "Adediwura Adedigba",
+        "Ajok Atem Biar",
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Benaiah Raini",
+        "Bernice Uwituze",
+        "Bryan Bakongo Bwemou",
+        "Chidera Anele",
+        "Chidiebere Ekwedike",
+        "Cynthia Nekesa",
+        "Denys Ntwaritaganzwa",
+        "Divine Ishimwe",
+        "Eliane Munezero",
+        "Emmanuel Obolo",
+        "Emmanuel Oden",
+        "Esther Umunyana",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Festus Bigirimana",
+        "Fidel Impano",
+        "Geofrey Tumwesigye",
+        "In?s Ikirezi",
+        "Innocente Gihozo",
+        "Ismail Kewa",
+        "Jesse Kiguta",
+        "Jordan Nguepi",
+        "Jules Gatete",
+        "Justice Chukwuonye",
+        "Kingdavid Chukwumere",
+        "Lindah Nyambura",
+        "Mahamat Ahmat",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Merveille Kangabire",
+        "Micah Buldo",
+        "Mutesi Josephine",
+        "Oluwatidemilade Olorunsola",
+        "Onochie Igboerika",
+        "Purity Kihiu",
+        "Rohaenat Mustapha",
+        "Rosine Uwineza",
+        "Shobi Ola-Adisa",
+        "Sifa Mwachoni",
+        "Simeon Nsabiyumva",
+        "Tesfahun Zana Fola",
+        "Theodora Omunizua",
+        "Vanessa Umugwaneza"
+      ],
+      "total_attendees": 46,
+      "speaking_interactions": {
+        "Chidera Anele": 1,
+        "Emmanuel Obolo": 3,
+        "Mutesi Josephine": 2,
+        "Eyiniolaoluwasimi Fagbemi": 4,
+        "Benaiah Raini": 1,
+        "Emmanuel Oden": 6,
+        "Adediwura Adedigba": 2,
+        "Jordan Nguepi": 1
+      },
+      "chat_interactions": {
+        "Eyiniolaoluwasimi Fagbemi": 22,
+        "Chidera Anele": 10,
+        "Ajok Atem Biar": 2,
+        "Ismail Kewa": 2,
+        "Jordan Nguepi": 5,
+        "Mutesi Josephine": 2,
+        "Innocente Gihozo": 2,
+        "Vanessa Umugwaneza": 2,
+        "In?s Ikirezi": 3,
+        "Fidel Impano": 1,
+        "Theodora Omunizua": 2,
+        "Mahamat Ahmat": 2,
+        "Cynthia Nekesa": 3,
+        "Onochie Igboerika": 3,
+        "Emmanuel Obolo": 2,
+        "Denys Ntwaritaganzwa": 1,
+        "Micah Buldo": 4,
+        "Sifa Mwachoni": 3,
+        "Lindah Nyambura": 1,
+        "Benaiah Raini": 2,
+        "Chidiebere Ekwedike": 4,
+        "Merveille Kangabire": 1,
+        "Purity Kihiu": 1,
+        "Jules Gatete": 1,
+        "Festus Bigirimana": 1,
+        "Tesfahun Zana Fola": 5,
+        "Divine Ishimwe": 1,
+        "Shobi Ola-Adisa": 3,
+        "Rohaenat Mustapha": 1,
+        "Bryan Bakongo Bwemou": 1,
+        "Jesse Kiguta": 1,
+        "Emmanuel Oden": 5,
+        "Adediwura Adedigba": 4
+      },
+      "time_participation": {
+        "00:00": 1,
+        "00:10": 2,
+        "00:20": 2,
+        "00:30": 1,
+        "00:50": 1,
+        "01:00": 3
+      },
+      "students_who_spoke": [
+        "Chidera Anele",
+        "Emmanuel Obolo",
+        "Mutesi Josephine",
+        "Eyiniolaoluwasimi Fagbemi",
+        "Benaiah Raini",
+        "Emmanuel Oden",
+        "Adediwura Adedigba",
+        "Jordan Nguepi"
+      ],
+      "students_who_chatted": [
+        "Eyiniolaoluwasimi Fagbemi",
+        "Chidera Anele",
+        "Ajok Atem Biar",
+        "Ismail Kewa",
+        "Jordan Nguepi",
+        "Mutesi Josephine",
+        "Innocente Gihozo",
+        "Vanessa Umugwaneza",
+        "In?s Ikirezi",
+        "Fidel Impano",
+        "Theodora Omunizua",
+        "Mahamat Ahmat",
+        "Cynthia Nekesa",
+        "Onochie Igboerika",
+        "Emmanuel Obolo",
+        "Denys Ntwaritaganzwa",
+        "Micah Buldo",
+        "Sifa Mwachoni",
+        "Lindah Nyambura",
+        "Benaiah Raini",
+        "Chidiebere Ekwedike",
+        "Merveille Kangabire",
+        "Purity Kihiu",
+        "Jules Gatete",
+        "Festus Bigirimana",
+        "Tesfahun Zana Fola",
+        "Divine Ishimwe",
+        "Shobi Ola-Adisa",
+        "Rohaenat Mustapha",
+        "Bryan Bakongo Bwemou",
+        "Jesse Kiguta",
+        "Emmanuel Oden",
+        "Adediwura Adedigba"
+      ],
+      "total_speakers": 8,
+      "total_chatters": 33,
+      "silent_students": [
+        "Albertine Ingabire",
+        "Ange Mukundente",
+        "Bernice Uwituze",
+        "Eliane Munezero",
+        "Esther Umunyana",
+        "Geofrey Tumwesigye",
+        "Justice Chukwuonye",
+        "Kingdavid Chukwumere",
+        "Marion Mwangi",
+        "Mary Doh",
+        "Oluwatidemilade Olorunsola",
+        "Rosine Uwineza"
+      ]
+    }
+  },
+  "student_overall_stats": {
+    "Adediwura Adedigba": {
+      "total_transcript_interactions": 17,
+      "total_chat_messages": 58,
+      "sessions_attended": 6,
+      "sessions_spoke": 5,
+      "sessions_chatted": 6,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Ajok Atem Biar": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 13,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 6,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Albertine Ingabire": {
+      "total_transcript_interactions": 1,
+      "total_chat_messages": 8,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18"
+      ]
+    },
+    "Ange Mukundente": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 8,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18"
+      ]
+    },
+    "Benaiah Raini": {
+      "total_transcript_interactions": 18,
+      "total_chat_messages": 7,
+      "sessions_attended": 6,
+      "sessions_spoke": 5,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/18",
+        "2025/09/25"
+      ]
+    },
+    "Bryan Bakongo Bwemou": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 9,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Chidera Anele": {
+      "total_transcript_interactions": 10,
+      "total_chat_messages": 60,
+      "sessions_attended": 6,
+      "sessions_spoke": 2,
+      "sessions_chatted": 6,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/18",
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Chidiebere Ekwedike": {
+      "total_transcript_interactions": 8,
+      "total_chat_messages": 55,
+      "sessions_attended": 6,
+      "sessions_spoke": 3,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09",
+        "2025/09/18",
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Cynthia Nekesa": {
+      "total_transcript_interactions": 1,
+      "total_chat_messages": 5,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Denys Ntwaritaganzwa": {
+      "total_transcript_interactions": 1,
+      "total_chat_messages": 5,
+      "sessions_attended": 4,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Divine Ishimwe": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 8,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Eliane Munezero": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 2,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 2,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/11",
+        "2025/09/18"
+      ]
+    },
+    "Emmanuel Obolo": {
+      "total_transcript_interactions": 4,
+      "total_chat_messages": 27,
+      "sessions_attended": 6,
+      "sessions_spoke": 2,
+      "sessions_chatted": 4,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/11",
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Emmanuel Oden": {
+      "total_transcript_interactions": 22,
+      "total_chat_messages": 52,
+      "sessions_attended": 6,
+      "sessions_spoke": 5,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/25"
+      ]
+    },
+    "Esther Umunyana": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 2,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 1,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/18"
+      ]
+    },
+    "Eyiniolaoluwasimi Fagbemi": {
+      "total_transcript_interactions": 34,
+      "total_chat_messages": 74,
+      "sessions_attended": 6,
+      "sessions_spoke": 4,
+      "sessions_chatted": 6,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Fidel Impano": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 3,
+      "sessions_attended": 4,
+      "sessions_spoke": 0,
+      "sessions_chatted": 2,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/25"
+      ]
+    },
+    "Geofrey Tumwesigye": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 7,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18"
+      ]
+    },
+    "In?s Ikirezi": {
+      "total_transcript_interactions": 1,
+      "total_chat_messages": 13,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/16"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Innocente Gihozo": {
+      "total_transcript_interactions": 1,
+      "total_chat_messages": 4,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Ismail Kewa": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 21,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Jesse Kiguta": {
+      "total_transcript_interactions": 6,
+      "total_chat_messages": 25,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 6,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/09"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Jordan Nguepi": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 8,
+      "sessions_attended": 5,
+      "sessions_spoke": 2,
+      "sessions_chatted": 2,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Josephine Mutesi": {
+      "total_transcript_interactions": 5,
+      "total_chat_messages": 10,
+      "sessions_attended": 4,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18"
+      ],
+      "speaking_dates": [
+        "2025/09/18"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/16",
+        "2025/09/18"
+      ]
+    },
+    "Jules Gatete": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 9,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Justice Chukwuonye": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 12,
+      "sessions_attended": 5,
+      "sessions_spoke": 0,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18"
+      ]
+    },
+    "Kevin Mugisha": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 2,
+      "sessions_attended": 2,
+      "sessions_spoke": 0,
+      "sessions_chatted": 1,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/23"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/23"
+      ]
+    },
+    "Lindah Nyambura": {
+      "total_transcript_interactions": 26,
+      "total_chat_messages": 18,
+      "sessions_attended": 6,
+      "sessions_spoke": 3,
+      "sessions_chatted": 6,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Mahamat Ahmat": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 13,
+      "sessions_attended": 5,
+      "sessions_spoke": 0,
+      "sessions_chatted": 4,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Marion Mwangi": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 1,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 1,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/18"
+      ]
+    },
+    "Merveille Kangabire": {
+      "total_transcript_interactions": 6,
+      "total_chat_messages": 11,
+      "sessions_attended": 6,
+      "sessions_spoke": 2,
+      "sessions_chatted": 4,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/16",
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/25"
+      ]
+    },
+    "Micah Buldo": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 19,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/18"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Oluwatidemilade Olorunsola": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 2,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 2,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/18"
+      ]
+    },
+    "Onochie Igboerika": {
+      "total_transcript_interactions": 25,
+      "total_chat_messages": 26,
+      "sessions_attended": 6,
+      "sessions_spoke": 3,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Purity Kihiu": {
+      "total_transcript_interactions": 4,
+      "total_chat_messages": 9,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/18"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Rohaenat Mustapha": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 5,
+      "sessions_attended": 5,
+      "sessions_spoke": 0,
+      "sessions_chatted": 4,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/25"
+      ]
+    },
+    "Rosine Uwineza": {
+      "total_transcript_interactions": 3,
+      "total_chat_messages": 6,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 4,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/18"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18"
+      ]
+    },
+    "Shobi Ola-Adisa": {
+      "total_transcript_interactions": 9,
+      "total_chat_messages": 12,
+      "sessions_attended": 6,
+      "sessions_spoke": 2,
+      "sessions_chatted": 5,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/18",
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Sifa Mwachoni": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 10,
+      "sessions_attended": 6,
+      "sessions_spoke": 1,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/18"
+      ],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/18",
+        "2025/09/25"
+      ]
+    },
+    "Tesfahun Zana Fola": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 18,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 4,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/18",
+        "2025/09/25"
+      ]
+    },
+    "Theodora Omunizua": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 23,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 6,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Vanessa Umugwaneza": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 7,
+      "sessions_attended": 6,
+      "sessions_spoke": 0,
+      "sessions_chatted": 3,
+      "attendance_dates": [
+        "2025/09/09",
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ]
+    },
+    "Bernice Uwituze": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 1,
+      "sessions_attended": 5,
+      "sessions_spoke": 1,
+      "sessions_chatted": 1,
+      "attendance_dates": [
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/18"
+      ]
+    },
+    "Festus Bigirimana": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 3,
+      "sessions_attended": 4,
+      "sessions_spoke": 0,
+      "sessions_chatted": 2,
+      "attendance_dates": [
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/11",
+        "2025/09/25"
+      ]
+    },
+    "Josiane Ishimwe": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 1,
+      "sessions_attended": 1,
+      "sessions_spoke": 0,
+      "sessions_chatted": 1,
+      "attendance_dates": [
+        "2025/09/11"
+      ],
+      "speaking_dates": [],
+      "chat_dates": [
+        "2025/09/11"
+      ]
+    },
+    "Magot Guut": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 4,
+      "sessions_attended": 2,
+      "sessions_spoke": 1,
+      "sessions_chatted": 2,
+      "attendance_dates": [
+        "2025/09/11",
+        "2025/09/18"
+      ],
+      "speaking_dates": [
+        "2025/09/18"
+      ],
+      "chat_dates": [
+        "2025/09/11",
+        "2025/09/18"
+      ]
+    },
+    "Mary Doh": {
+      "total_transcript_interactions": 0,
+      "total_chat_messages": 0,
+      "sessions_attended": 5,
+      "sessions_spoke": 0,
+      "sessions_chatted": 0,
+      "attendance_dates": [
+        "2025/09/11",
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [],
+      "chat_dates": []
+    },
+    "Kingdavid Chukwumere": {
+      "total_transcript_interactions": 1,
+      "total_chat_messages": 2,
+      "sessions_attended": 4,
+      "sessions_spoke": 1,
+      "sessions_chatted": 1,
+      "attendance_dates": [
+        "2025/09/16",
+        "2025/09/18",
+        "2025/09/23",
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/23"
+      ],
+      "chat_dates": [
+        "2025/09/23"
+      ]
+    },
+    "Mutesi Josephine": {
+      "total_transcript_interactions": 2,
+      "total_chat_messages": 2,
+      "sessions_attended": 1,
+      "sessions_spoke": 1,
+      "sessions_chatted": 1,
+      "attendance_dates": [
+        "2025/09/25"
+      ],
+      "speaking_dates": [
+        "2025/09/25"
+      ],
+      "chat_dates": [
+        "2025/09/25"
+      ]
+    }
+  },
+  "engagement_metrics": {
+    "Adediwura Adedigba": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 83.3,
+      "chat_rate": 100.0,
+      "engagement_score": 94.2,
+      "total_interactions": 75,
+      "avg_interactions_per_session": 12.5
+    },
+    "Ajok Atem Biar": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 100.0,
+      "engagement_score": 65.0,
+      "total_interactions": 13,
+      "avg_interactions_per_session": 2.17
+    },
+    "Albertine Ingabire": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 50.0,
+      "engagement_score": 58.3,
+      "total_interactions": 9,
+      "avg_interactions_per_session": 1.5
+    },
+    "Ange Mukundente": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 50.0,
+      "engagement_score": 58.3,
+      "total_interactions": 10,
+      "avg_interactions_per_session": 1.67
+    },
+    "Benaiah Raini": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 83.3,
+      "chat_rate": 50.0,
+      "engagement_score": 81.7,
+      "total_interactions": 25,
+      "avg_interactions_per_session": 4.17
+    },
+    "Bryan Bakongo Bwemou": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 83.3,
+      "engagement_score": 60.8,
+      "total_interactions": 9,
+      "avg_interactions_per_session": 1.5
+    },
+    "Chidera Anele": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 33.3,
+      "chat_rate": 100.0,
+      "engagement_score": 76.7,
+      "total_interactions": 70,
+      "avg_interactions_per_session": 11.67
+    },
+    "Chidiebere Ekwedike": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 50.0,
+      "chat_rate": 83.3,
+      "engagement_score": 78.3,
+      "total_interactions": 63,
+      "avg_interactions_per_session": 10.5
+    },
+    "Cynthia Nekesa": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 50.0,
+      "engagement_score": 58.3,
+      "total_interactions": 6,
+      "avg_interactions_per_session": 1.0
+    },
+    "Denys Ntwaritaganzwa": {
+      "attendance_rate": 66.7,
+      "speaking_rate": 25.0,
+      "chat_rate": 75.0,
+      "engagement_score": 54.2,
+      "total_interactions": 6,
+      "avg_interactions_per_session": 1.5
+    },
+    "Divine Ishimwe": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 83.3,
+      "engagement_score": 60.8,
+      "total_interactions": 8,
+      "avg_interactions_per_session": 1.33
+    },
+    "Eliane Munezero": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 33.3,
+      "engagement_score": 48.3,
+      "total_interactions": 2,
+      "avg_interactions_per_session": 0.33
+    },
+    "Emmanuel Obolo": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 33.3,
+      "chat_rate": 66.7,
+      "engagement_score": 68.3,
+      "total_interactions": 31,
+      "avg_interactions_per_session": 5.17
+    },
+    "Emmanuel Oden": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 83.3,
+      "chat_rate": 83.3,
+      "engagement_score": 90.0,
+      "total_interactions": 74,
+      "avg_interactions_per_session": 12.33
+    },
+    "Esther Umunyana": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 16.7,
+      "engagement_score": 44.2,
+      "total_interactions": 2,
+      "avg_interactions_per_session": 0.33
+    },
+    "Eyiniolaoluwasimi Fagbemi": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 66.7,
+      "chat_rate": 100.0,
+      "engagement_score": 88.3,
+      "total_interactions": 108,
+      "avg_interactions_per_session": 18.0
+    },
+    "Fidel Impano": {
+      "attendance_rate": 66.7,
+      "speaking_rate": 0.0,
+      "chat_rate": 50.0,
+      "engagement_score": 39.2,
+      "total_interactions": 3,
+      "avg_interactions_per_session": 0.75
+    },
+    "Geofrey Tumwesigye": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 50.0,
+      "engagement_score": 58.3,
+      "total_interactions": 9,
+      "avg_interactions_per_session": 1.5
+    },
+    "In?s Ikirezi": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 83.3,
+      "engagement_score": 66.7,
+      "total_interactions": 14,
+      "avg_interactions_per_session": 2.33
+    },
+    "Innocente Gihozo": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 50.0,
+      "engagement_score": 58.3,
+      "total_interactions": 5,
+      "avg_interactions_per_session": 0.83
+    },
+    "Ismail Kewa": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 83.3,
+      "engagement_score": 60.8,
+      "total_interactions": 21,
+      "avg_interactions_per_session": 3.5
+    },
+    "Jesse Kiguta": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 100.0,
+      "engagement_score": 70.8,
+      "total_interactions": 31,
+      "avg_interactions_per_session": 5.17
+    },
+    "Jordan Nguepi": {
+      "attendance_rate": 83.3,
+      "speaking_rate": 40.0,
+      "chat_rate": 40.0,
+      "engagement_score": 57.3,
+      "total_interactions": 10,
+      "avg_interactions_per_session": 2.0
+    },
+    "Josephine Mutesi": {
+      "attendance_rate": 66.7,
+      "speaking_rate": 25.0,
+      "chat_rate": 75.0,
+      "engagement_score": 54.2,
+      "total_interactions": 15,
+      "avg_interactions_per_session": 3.75
+    },
+    "Jules Gatete": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 83.3,
+      "engagement_score": 60.8,
+      "total_interactions": 9,
+      "avg_interactions_per_session": 1.5
+    },
+    "Justice Chukwuonye": {
+      "attendance_rate": 83.3,
+      "speaking_rate": 0.0,
+      "chat_rate": 60.0,
+      "engagement_score": 48.3,
+      "total_interactions": 12,
+      "avg_interactions_per_session": 2.4
+    },
+    "Kevin Mugisha": {
+      "attendance_rate": 33.3,
+      "speaking_rate": 0.0,
+      "chat_rate": 50.0,
+      "engagement_score": 25.8,
+      "total_interactions": 2,
+      "avg_interactions_per_session": 1.0
+    },
+    "Lindah Nyambura": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 50.0,
+      "chat_rate": 100.0,
+      "engagement_score": 82.5,
+      "total_interactions": 44,
+      "avg_interactions_per_session": 7.33
+    },
+    "Mahamat Ahmat": {
+      "attendance_rate": 83.3,
+      "speaking_rate": 0.0,
+      "chat_rate": 80.0,
+      "engagement_score": 53.3,
+      "total_interactions": 13,
+      "avg_interactions_per_session": 2.6
+    },
+    "Marion Mwangi": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 16.7,
+      "engagement_score": 44.2,
+      "total_interactions": 1,
+      "avg_interactions_per_session": 0.17
+    },
+    "Merveille Kangabire": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 33.3,
+      "chat_rate": 66.7,
+      "engagement_score": 68.3,
+      "total_interactions": 17,
+      "avg_interactions_per_session": 2.83
+    },
+    "Micah Buldo": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 83.3,
+      "engagement_score": 66.7,
+      "total_interactions": 21,
+      "avg_interactions_per_session": 3.5
+    },
+    "Oluwatidemilade Olorunsola": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 33.3,
+      "engagement_score": 48.3,
+      "total_interactions": 2,
+      "avg_interactions_per_session": 0.33
+    },
+    "Onochie Igboerika": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 50.0,
+      "chat_rate": 83.3,
+      "engagement_score": 78.3,
+      "total_interactions": 51,
+      "avg_interactions_per_session": 8.5
+    },
+    "Purity Kihiu": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 83.3,
+      "engagement_score": 66.7,
+      "total_interactions": 13,
+      "avg_interactions_per_session": 2.17
+    },
+    "Rohaenat Mustapha": {
+      "attendance_rate": 83.3,
+      "speaking_rate": 0.0,
+      "chat_rate": 80.0,
+      "engagement_score": 53.3,
+      "total_interactions": 5,
+      "avg_interactions_per_session": 1.0
+    },
+    "Rosine Uwineza": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 66.7,
+      "engagement_score": 62.5,
+      "total_interactions": 9,
+      "avg_interactions_per_session": 1.5
+    },
+    "Shobi Ola-Adisa": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 33.3,
+      "chat_rate": 83.3,
+      "engagement_score": 72.5,
+      "total_interactions": 21,
+      "avg_interactions_per_session": 3.5
+    },
+    "Sifa Mwachoni": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 16.7,
+      "chat_rate": 50.0,
+      "engagement_score": 58.3,
+      "total_interactions": 12,
+      "avg_interactions_per_session": 2.0
+    },
+    "Tesfahun Zana Fola": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 66.7,
+      "engagement_score": 56.7,
+      "total_interactions": 18,
+      "avg_interactions_per_session": 3.0
+    },
+    "Theodora Omunizua": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 100.0,
+      "engagement_score": 65.0,
+      "total_interactions": 23,
+      "avg_interactions_per_session": 3.83
+    },
+    "Vanessa Umugwaneza": {
+      "attendance_rate": 100.0,
+      "speaking_rate": 0.0,
+      "chat_rate": 50.0,
+      "engagement_score": 52.5,
+      "total_interactions": 7,
+      "avg_interactions_per_session": 1.17
+    },
+    "Bernice Uwituze": {
+      "attendance_rate": 83.3,
+      "speaking_rate": 20.0,
+      "chat_rate": 20.0,
+      "engagement_score": 45.3,
+      "total_interactions": 3,
+      "avg_interactions_per_session": 0.6
+    },
+    "Festus Bigirimana": {
+      "attendance_rate": 66.7,
+      "speaking_rate": 0.0,
+      "chat_rate": 50.0,
+      "engagement_score": 39.2,
+      "total_interactions": 3,
+      "avg_interactions_per_session": 0.75
+    },
+    "Josiane Ishimwe": {
+      "attendance_rate": 16.7,
+      "speaking_rate": 0.0,
+      "chat_rate": 100.0,
+      "engagement_score": 31.7,
+      "total_interactions": 1,
+      "avg_interactions_per_session": 1.0
+    },
+    "Magot Guut": {
+      "attendance_rate": 33.3,
+      "speaking_rate": 50.0,
+      "chat_rate": 100.0,
+      "engagement_score": 55.8,
+      "total_interactions": 6,
+      "avg_interactions_per_session": 3.0
+    },
+    "Mary Doh": {
+      "attendance_rate": 83.3,
+      "speaking_rate": 0.0,
+      "chat_rate": 0.0,
+      "engagement_score": 33.3,
+      "total_interactions": 0,
+      "avg_interactions_per_session": 0.0
+    },
+    "Kingdavid Chukwumere": {
+      "attendance_rate": 66.7,
+      "speaking_rate": 25.0,
+      "chat_rate": 25.0,
+      "engagement_score": 41.7,
+      "total_interactions": 3,
+      "avg_interactions_per_session": 0.75
+    },
+    "Mutesi Josephine": {
+      "attendance_rate": 16.7,
+      "speaking_rate": 100.0,
+      "chat_rate": 100.0,
+      "engagement_score": 66.7,
+      "total_interactions": 4,
+      "avg_interactions_per_session": 4.0
+    }
+  },
+  "special_students": {
+    "# The script will use partial matching, so you can use first name, last name, or full name": {
+      "matched_names": [
+        "Esther Umunyana",
+        "Jordan Nguepi",
+        "Oluwatidemilade Olorunsola",
+        "Theodora Omunizua"
+      ],
+      "combined_stats": {
+        "total_transcript_interactions": 2,
+        "total_chat_messages": 35,
+        "sessions_attended": 23,
+        "sessions_spoke": 2,
+        "sessions_chatted": 11,
+        "unique_attendance_dates": 6
+      }
+    },
+    "# Mary": {
+      "matched_names": [
+        "Mary Doh"
+      ],
+      "combined_stats": {
+        "total_transcript_interactions": 0,
+        "total_chat_messages": 0,
+        "sessions_attended": 5,
+        "sessions_spoke": 0,
+        "sessions_chatted": 0,
+        "unique_attendance_dates": 5
+      }
+    }
+  },
+  "generated_at": "2025-09-30T11:33:03.028410",
+  "teacher_name": "Simeon Nsabiyumva"
+}
