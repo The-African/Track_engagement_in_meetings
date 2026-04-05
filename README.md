@@ -11,7 +11,7 @@ Counts interactions from the transcript and exported chat, shows who participate
 Clone the repo, and if you have python, you're set:
 
 ```
-git clone https://github.com/waka-man/interaction_check.git
+https://github.com/The-African/Track_engagement_in_meetings.git
 cd interaction_check
 ```
 
